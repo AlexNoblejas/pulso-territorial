@@ -4,6 +4,234 @@
  "ok": true,
  "items": [
   {
+   "id": "1c4ad66980571886",
+   "url": "https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/10.%20Anexos%20-%20Informe%20mensual%20OGASA%20Octubre%202026.pdf",
+   "page": 5,
+   "quote": "3 Seguimiento Oriente Loreto Plan de Cierre de Brechas (PCB) para la población del ámbito petrolero de las provincias de Datem del Marañón, Loreto, Alto Amazonas, Requena y Maynas. 13OCT2026: PCM realizó una reunión en la que se presentó el avance de proyectos y actividades en el marco del PCB, con corte al mes de junio de 2026. 4 Seguimiento Oriente Loreto Consulta previa del lote 192.",
+   "title": "Informe N.º 10-2026-OGASA · conflictos socioambientales",
+   "date": null,
+   "period": "2026-10",
+   "connector": "SINIA · MINAM/OGASA",
+   "literal": true,
+   "kind": "Informe",
+   "document_url": "https://sinia.minam.gob.pe/documentos/informe-ndeg-010-2026-ogasa-gestion-socioambiental",
+   "institution_key": "minam",
+   "institution": "MINAM",
+   "role": "Ejecutivo · ambiente",
+   "lens": "Prioriza la dimensión socioambiental y el seguimiento de compromisos ambientales.",
+   "companies": [
+    "hidrocarburos"
+   ],
+   "case_codes": [],
+   "tags": [
+    "Diálogo y acuerdos",
+    "Ambiental"
+   ]
+  },
+  {
+   "id": "2b775fd4f37862e6",
+   "url": "https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/10.%20Anexos%20-%20Informe%20mensual%20OGASA%20Octubre%202026.pdf",
+   "page": 5,
+   "quote": "4 Seguimiento Oriente Loreto Consulta previa del lote 192. 22OCT2026: Petroperú asumirá la totalidad de la participación contractual en el Lote 192, en Loreto, tras la aprobación de la transferencia del 61% que mantenía Altamesa Energy Perú. La medida fue oficializada mediante el Decreto Supremo N.° 021 -2026- EM, publicado e l 17 de octubre en el diario oficial El Peruano, que también autoriza a Perupetro a suscribir la modificación del contrato de explotación.",
+   "title": "Informe N.º 10-2026-OGASA · conflictos socioambientales",
+   "date": null,
+   "period": "2026-10",
+   "connector": "SINIA · MINAM/OGASA",
+   "literal": true,
+   "kind": "Informe",
+   "document_url": "https://sinia.minam.gob.pe/documentos/informe-ndeg-010-2026-ogasa-gestion-socioambiental",
+   "institution_key": "minam",
+   "institution": "MINAM",
+   "role": "Ejecutivo · ambiente",
+   "lens": "Prioriza la dimensión socioambiental y el seguimiento de compromisos ambientales.",
+   "companies": [
+    "hidrocarburos"
+   ],
+   "case_codes": [
+    "1459-1125"
+   ],
+   "tags": [
+    "Ambiental"
+   ]
+  },
+  {
+   "id": "06b259b1aab3c9eb",
+   "url": "https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/10.%20Anexos%20-%20Informe%20mensual%20OGASA%20Octubre%202026.pdf",
+   "page": 8,
+   "quote": "20 Tratamiento Suroriente Apurímac Grupo de Trabajo de naturaleza temporal denominado “Espacio de diálogo para el desarrollo de la provincia de Cotabambas y distrito de progreso de la provincia de Grau”. En el mes de octubre de 2026 no se registran nuevas actividades. 21 Tratamiento Suroriente Apurímac Diálogo entre el ejecutivo con el distrito de Challhuahuacho (decreto supremo N°005 -2016- PCM). En el mes de octubre de 2026 no se registran nuevas actividades.",
+   "title": "Informe N.º 10-2026-OGASA · conflictos socioambientales",
+   "date": null,
+   "period": "2026-10",
+   "connector": "SINIA · MINAM/OGASA",
+   "literal": true,
+   "kind": "Informe",
+   "document_url": "https://sinia.minam.gob.pe/documentos/informe-ndeg-010-2026-ogasa-gestion-socioambiental",
+   "institution_key": "minam",
+   "institution": "MINAM",
+   "role": "Ejecutivo · ambiente",
+   "lens": "Prioriza la dimensión socioambiental y el seguimiento de compromisos ambientales.",
+   "companies": [
+    "mineria"
+   ],
+   "case_codes": [],
+   "tags": [
+    "Diálogo y acuerdos",
+    "Ambiental"
+   ]
+  },
+  {
+   "id": "e669699fd7253bb3",
+   "url": "https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/10.%20Anexos%20-%20Informe%20mensual%20OGASA%20Octubre%202026.pdf",
+   "page": 8,
+   "quote": "21 Tratamiento Suroriente Apurímac Diálogo entre el ejecutivo con el distrito de Challhuahuacho (decreto supremo N°005 -2016- PCM). En el mes de octubre de 2026 no se registran nuevas actividades. 22 Seguimiento Sur Puno Comisión Multisectorial para la prevención y recuperación ambiental de la cuenca del Lago Titicaca y sus afluentes.",
+   "title": "Informe N.º 10-2026-OGASA · conflictos socioambientales",
+   "date": null,
+   "period": "2026-10",
+   "connector": "SINIA · MINAM/OGASA",
+   "literal": true,
+   "kind": "Informe",
+   "document_url": "https://sinia.minam.gob.pe/documentos/informe-ndeg-010-2026-ogasa-gestion-socioambiental",
+   "institution_key": "minam",
+   "institution": "MINAM",
+   "role": "Ejecutivo · ambiente",
+   "lens": "Prioriza la dimensión socioambiental y el seguimiento de compromisos ambientales.",
+   "companies": [
+    "mineria"
+   ],
+   "case_codes": [],
+   "tags": [
+    "Diálogo y acuerdos",
+    "Ambiental"
+   ]
+  },
+  {
+   "id": "c62ab0b2e60d3eb3",
+   "url": "https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/10.%20Anexos%20-%20Informe%20mensual%20OGASA%20Octubre%202026.pdf",
+   "page": 11,
+   "quote": "11 Anexo 2: Casos priorizados OEFA N.º Departamento Actividad Línea de Acción Espacio / caso 1 Apurímac Minería Tratamiento Comisión Multisectorial Cotabambas. 2 Junín Minería Seguimiento Comité Chinchaycocha. 3 Loreto Hidrocarburos Tratamiento Mesa de Trabajo Cuatro Cuencas. 4 Moquegua Minería Tratamiento Mesa de Diálogo del Río Coralaque. 5 Puno Minería Tratamiento Mesa de Trabajo de Llallimayo. 6 Cusco Minería Tratamiento Mesa de Diálogo de Espinar.",
+   "title": "Informe N.º 10-2026-OGASA · conflictos socioambientales",
+   "date": null,
+   "period": "2026-10",
+   "connector": "SINIA · MINAM/OGASA",
+   "literal": true,
+   "kind": "Informe",
+   "document_url": "https://sinia.minam.gob.pe/documentos/informe-ndeg-010-2026-ogasa-gestion-socioambiental",
+   "institution_key": "minam",
+   "institution": "MINAM",
+   "role": "Ejecutivo · ambiente",
+   "lens": "Prioriza la dimensión socioambiental y el seguimiento de compromisos ambientales.",
+   "companies": [
+    "mineria"
+   ],
+   "case_codes": [],
+   "tags": [
+    "Diálogo y acuerdos",
+    "Ambiental"
+   ]
+  },
+  {
+   "id": "e649792fc38cc690",
+   "url": "https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/10.%20Anexos%20-%20Informe%20mensual%20OGASA%20Octubre%202026.pdf",
+   "page": 11,
+   "quote": "10 Apurímac Minería Prevención Problemática socioambiental - Comunidad campesina Huancuire - Las Bambas. 11 La libertad Industria Seguimiento Mesa de Trabajo Salaverry. 12 Apurímac Minería Prevención Reuniones Challhuahuacho. 13 Pasco Minería Tratamiento Mesa de Trabajo Plan río Ragra. 14 Loreto Hidrocarburos Tratamiento Consulta Previa Lote 8. 15 Ancash Minería Seguimiento Problemática Mesa Metales de Áncash.",
+   "title": "Informe N.º 10-2026-OGASA · conflictos socioambientales",
+   "date": null,
+   "period": "2026-10",
+   "connector": "SINIA · MINAM/OGASA",
+   "literal": true,
+   "kind": "Informe",
+   "document_url": "https://sinia.minam.gob.pe/documentos/informe-ndeg-010-2026-ogasa-gestion-socioambiental",
+   "institution_key": "minam",
+   "institution": "MINAM",
+   "role": "Ejecutivo · ambiente",
+   "lens": "Prioriza la dimensión socioambiental y el seguimiento de compromisos ambientales.",
+   "companies": [
+    "mineria"
+   ],
+   "case_codes": [
+    "1229-0621"
+   ],
+   "tags": [
+    "Diálogo y acuerdos",
+    "Ambiental"
+   ]
+  },
+  {
+   "id": "2d10e7107b685cd5",
+   "url": "https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/10.%20Anexos%20-%20Informe%20mensual%20OGASA%20Octubre%202026.pdf",
+   "page": 11,
+   "quote": "12 Apurímac Minería Prevención Reuniones Challhuahuacho. 13 Pasco Minería Tratamiento Mesa de Trabajo Plan río Ragra. 14 Loreto Hidrocarburos Tratamiento Consulta Previa Lote 8. 15 Ancash Minería Seguimiento Problemática Mesa Metales de Áncash. 16 Lima Industria Prevención Problemática Ladrilleras de Huachipa.",
+   "title": "Informe N.º 10-2026-OGASA · conflictos socioambientales",
+   "date": null,
+   "period": "2026-10",
+   "connector": "SINIA · MINAM/OGASA",
+   "literal": true,
+   "kind": "Informe",
+   "document_url": "https://sinia.minam.gob.pe/documentos/informe-ndeg-010-2026-ogasa-gestion-socioambiental",
+   "institution_key": "minam",
+   "institution": "MINAM",
+   "role": "Ejecutivo · ambiente",
+   "lens": "Prioriza la dimensión socioambiental y el seguimiento de compromisos ambientales.",
+   "companies": [
+    "mineria"
+   ],
+   "case_codes": [],
+   "tags": [
+    "Diálogo y acuerdos",
+    "Ambiental"
+   ]
+  },
+  {
+   "id": "bf2f21ac8ee2f81c",
+   "url": "https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/10.%20Anexos%20-%20Informe%20mensual%20OGASA%20Octubre%202026.pdf",
+   "page": 11,
+   "quote": "22 Loreto Hidrocarburos Seguimiento Problemática Socioambiental CCNN Sinchi Roca Pijuayal / Petroperú EA km+315 - Tramo II ONP. 23 Cusco Minería Tratamiento Problemática Socioambiental de las CC en el ámbito de Antapaccay. 24 Loreto Hidrocarburos Seguimiento Problemática Socioambiental por el Derrame de Petróleo Crudo de la Barcaza A/F Petronorte 2 en el Río Amazonas. 25 Cusco Hidrocarburos Tratamiento Mesa Técnica Emergencia Ambiental KP43 – TGP. Fuente: Elaboración OGASA.",
+   "title": "Informe N.º 10-2026-OGASA · conflictos socioambientales",
+   "date": null,
+   "period": "2026-10",
+   "connector": "SINIA · MINAM/OGASA",
+   "literal": true,
+   "kind": "Informe",
+   "document_url": "https://sinia.minam.gob.pe/documentos/informe-ndeg-010-2026-ogasa-gestion-socioambiental",
+   "institution_key": "minam",
+   "institution": "MINAM",
+   "role": "Ejecutivo · ambiente",
+   "lens": "Prioriza la dimensión socioambiental y el seguimiento de compromisos ambientales.",
+   "companies": [
+    "hidrocarburos"
+   ],
+   "case_codes": [
+    "1403-0325"
+   ],
+   "tags": [
+    "Ambiental"
+   ]
+  },
+  {
+   "id": "89ea7a1621c2b534",
+   "url": "https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/10.%20Anexos%20-%20Informe%20mensual%20OGASA%20Octubre%202026.pdf",
+   "page": 12,
+   "quote": "Las Bambas Minería Apurímac Alto Antes de la elaboración 2 EIA-d del Proyecto Los Calatos Minería Moquegua Medio Antes de la elaboración 3 EIA-d del Proyecto Atalaya Minería Áncash Medio Antes de la elaboración 4 Cuarta MEIA-d de la U.M. Constancia Minería Cusco Medio Elaboración 5 MEIA-d de la U.M. Cerro de Pasco Minería Pasco Medio Elaboración 6 Segunda MEIA-d de la U.M.",
+   "title": "Informe N.º 10-2026-OGASA · conflictos socioambientales",
+   "date": null,
+   "period": "2026-10",
+   "connector": "SINIA · MINAM/OGASA",
+   "literal": true,
+   "kind": "Informe",
+   "document_url": "https://sinia.minam.gob.pe/documentos/informe-ndeg-010-2026-ogasa-gestion-socioambiental",
+   "institution_key": "minam",
+   "institution": "MINAM",
+   "role": "Ejecutivo · ambiente",
+   "lens": "Prioriza la dimensión socioambiental y el seguimiento de compromisos ambientales.",
+   "companies": [
+    "mineria"
+   ],
+   "case_codes": [],
+   "tags": [
+    "Ambiental"
+   ]
+  },
+  {
    "id": "c9a1638d8e2c2873",
    "url": "https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/1.%20Informe%20mensual%20OGASA%20-%20Julio%202026.pdf",
    "page": 17,
@@ -625,11 +853,11 @@
    ]
   }
  ],
- "fetched": 25,
- "new": 0,
+ "fetched": 33,
+ "new": 9,
  "requests": 13,
  "error": null,
- "checked_at": "2026-11-19T13:27:45.891996+00:00",
- "seconds": 26.9,
- "last_ok_at": "2026-11-19T13:27:45.891996+00:00"
+ "checked_at": "2026-11-26T17:52:41.419041+00:00",
+ "seconds": 20.4,
+ "last_ok_at": "2026-11-26T17:52:41.419041+00:00"
 }

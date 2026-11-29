@@ -1,6 +1,43 @@
 {
  "runs": [
   {
+   "started_at": "2026-11-29T15:34:08.767926+00:00",
+   "finished_at": "2026-11-29T15:38:50.716306+00:00",
+   "trigger": "estación local (laptop en Perú)",
+   "run_url": null,
+   "ok": false,
+   "steps": [
+    {
+     "step": "ogasa",
+     "label": "SINIA: informes mensuales MINAM/OGASA (PDF)",
+     "ok": false,
+     "detail": "ValueError: No respondió: https://sinia.minam.gob.pe/taxonomy/term/146150 · se conserva la copia del 2026-11-28 (34 registros)",
+     "seconds": 39.7
+    },
+    {
+     "step": "geoperu",
+     "label": "GEOPERÚ: capas territoriales por ArcGIS REST",
+     "ok": false,
+     "detail": "antamina: 4 capas con ReadTimeout: HTTPSConnectionPool(host='geoservidorperu.minam · se conserva la copia del 2026-11-29 · mineria: 4 capas con ValueError: Unable to complete operation. · se conserva la copia del 2026-11",
+     "seconds": 187.0
+    },
+    {
+     "step": "cartera",
+     "label": "Reconstrucción de carteras y alertas",
+     "ok": true,
+     "detail": "7 casos · 8 alertas activas",
+     "seconds": 25.3
+    },
+    {
+     "step": "enlaces",
+     "label": "Verificación automática de todos los enlaces mostrados",
+     "ok": true,
+     "detail": "260 enlaces · 260 responden · 0 bloquean al verificador · 0 rotos · 0 sin respuesta",
+     "seconds": 29.9
+    }
+   ]
+  },
+  {
    "started_at": "2026-11-28T15:24:50.645345+00:00",
    "finished_at": "2026-11-28T15:25:45.161872+00:00",
    "trigger": "estación local (laptop en Perú)",

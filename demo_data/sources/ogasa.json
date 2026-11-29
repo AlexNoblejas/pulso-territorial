@@ -1,7 +1,7 @@
 {
  "name": "ogasa",
  "label": "Informes mensuales MINAM/OGASA (SINIA)",
- "ok": true,
+ "ok": false,
  "items": [
   {
    "id": "1c4ad66980571886",
@@ -853,11 +853,11 @@
    ]
   }
  ],
- "fetched": 24,
+ "fetched": 0,
  "new": 0,
  "requests": 13,
- "error": null,
- "checked_at": "2026-11-28T15:25:07.038604+00:00",
- "seconds": 16.4,
+ "error": "ValueError: No respondió: https://sinia.minam.gob.pe/taxonomy/term/146150",
+ "checked_at": "2026-11-29T15:34:48.245938+00:00",
+ "seconds": 39.5,
  "last_ok_at": "2026-11-28T15:25:07.038604+00:00"
 }

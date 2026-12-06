@@ -1,6 +1,43 @@
 {
  "runs": [
   {
+   "started_at": "2026-12-06T17:16:14.067038+00:00",
+   "finished_at": "2026-12-06T17:20:05.486023+00:00",
+   "trigger": "estación local (laptop en Perú)",
+   "run_url": null,
+   "ok": true,
+   "steps": [
+    {
+     "step": "ogasa",
+     "label": "SINIA: informes mensuales MINAM/OGASA (PDF)",
+     "ok": true,
+     "detail": "24 registros leídos · 0 nuevos · 34 acumulados · 13 solicitudes",
+     "seconds": 19.0
+    },
+    {
+     "step": "geoperu",
+     "label": "GEOPERÚ: capas territoriales por ArcGIS REST",
+     "ok": true,
+     "detail": "antamina: 1849 elementos en 5 capas · mineria: 505 elementos en 5 capas · hidrocarburos: 361 elementos en 6 capas",
+     "seconds": 14.5
+    },
+    {
+     "step": "cartera",
+     "label": "Reconstrucción de carteras y alertas",
+     "ok": true,
+     "detail": "7 casos · 6 alertas activas",
+     "seconds": 37.9
+    },
+    {
+     "step": "enlaces",
+     "label": "Verificación automática de todos los enlaces mostrados",
+     "ok": true,
+     "detail": "260 enlaces · 258 responden · 0 bloquean al verificador · 0 rotos · 2 sin respuesta",
+     "seconds": 159.9
+    }
+   ]
+  },
+  {
    "started_at": "2026-11-29T15:34:08.767926+00:00",
    "finished_at": "2026-11-29T15:38:50.716306+00:00",
    "trigger": "estación local (laptop en Perú)",
